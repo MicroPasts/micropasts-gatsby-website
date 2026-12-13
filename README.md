@@ -4,6 +4,8 @@ MicroPasts is a collaborative platform for crowdsourcing and crowdfunding resear
 
 This repository contains the code for the MicroPasts website, built as a simple one-page application using [Gatsby](https://www.gatsbyjs.com/). The site provides information about the project, showcases ongoing initiatives, and offers ways for the community to get involved.
 
+The home page includes a 3D model playlist using `@micropasts/glb-model-viewer`. Its model list is maintained in `src/components/structure/model-filmstrip.js`, and the GLB files are served from `static/glb/`.
+
 ## 🚀 Getting Started
 
 Follow these steps to set up and run the website locally:

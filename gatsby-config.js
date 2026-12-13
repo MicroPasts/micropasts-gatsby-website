@@ -61,6 +61,7 @@ module.exports = {
                     'src/styles/global.css',
                     'node_modules/react-back-to-top/dist/BackToTop.css',
                     'node_modules/vanilla-cookieconsent/dist/cookieconsent.css',
+                    'node_modules/@micropasts/glb-model-viewer/dist/glb-model-viewer.css',
                 ],
                 purgeCSSOptions: {
                     safelist: purgeCssSafelist,

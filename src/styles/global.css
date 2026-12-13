@@ -78,6 +78,11 @@ nav.pagination {
     overflow: hidden;
 }
 
+.model-filmstrip-viewer {
+    width: 100%;
+    height: 700px;
+}
+
 .npm-tool-image-link,
 .npm-tool-image-link:hover {
     text-decoration: none;

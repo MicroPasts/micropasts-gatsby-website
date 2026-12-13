@@ -8,13 +8,15 @@ import HelpYou from "../components/structure/help-you";
 import Collaborators from "../components/structure/collaborators";
 import FeaturedProject from "../components/structure/featured-project";
 import NpmTools from "../components/structure/npm-tools";
+import ModelFilmstrip from "../components/structure/model-filmstrip";
 const IndexPage = () => (
   <Layout>
     <CtaInvolved />
-      <WhyUs />
-      <NpmTools />
-      <FeaturedProject />
-      <Collaborators />
+    <WhyUs />
+    <NpmTools />
+    <ModelFilmstrip />
+    <FeaturedProject />
+    <Collaborators />
     <OurTeam />
     <HelpYou />
   </Layout>
