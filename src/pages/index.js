@@ -7,10 +7,12 @@ import OurTeam from "../components/structure/our-team";
 import HelpYou from "../components/structure/help-you";
 import Collaborators from "../components/structure/collaborators";
 import FeaturedProject from "../components/structure/featured-project";
+import NpmTools from "../components/structure/npm-tools";
 const IndexPage = () => (
   <Layout>
     <CtaInvolved />
       <WhyUs />
+      <NpmTools />
       <FeaturedProject />
       <Collaborators />
     <OurTeam />

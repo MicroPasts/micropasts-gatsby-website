@@ -73,3 +73,51 @@ nav.pagination {
     padding-top: 5rem !important;
     padding-bottom: 5rem !important;
 }
+
+.npm-tool-card {
+    overflow: hidden;
+}
+
+.npm-tool-image-link,
+.npm-tool-image-link:hover {
+    text-decoration: none;
+}
+
+.npm-tool-image {
+    height: 240px;
+    object-fit: cover;
+    border-bottom: 1px solid rgba(44, 31, 109, 0.08);
+}
+
+.npm-tools-carousel {
+    min-height: 420px;
+}
+
+.npm-tools-carousel .carousel-control-prev,
+.npm-tools-carousel .carousel-control-next {
+    width: 5%;
+    filter: invert(1) grayscale(100%);
+}
+
+.npm-tools-carousel .carousel-indicators [data-bs-target] {
+    background-color: #198754;
+}
+
+@media (max-width: 767.98px) {
+    .npm-tool-image {
+        height: 190px;
+    }
+
+    .npm-tools-carousel {
+        min-height: 520px;
+    }
+
+    .npm-tools-carousel .carousel-item .col:nth-of-type(2) {
+        display: none !important;
+    }
+
+    .npm-tools-carousel .carousel-control-prev,
+    .npm-tools-carousel .carousel-control-next {
+        width: 12%;
+    }
+}
