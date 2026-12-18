@@ -2,6 +2,7 @@ import * as React from "react"
 import Layout from "../components/layout"
 import Seo from "../components/structure/seo"
 import CtaInvolved  from "../components/structure/cta-involved";
+import CitizenScienceInvite from "../components/structure/citizen-science-invite";
 import WhyUs from "../components/structure/why-us";
 import OurTeam from "../components/structure/our-team";
 import HelpYou from "../components/structure/help-you";
@@ -10,6 +11,7 @@ import FeaturedProject from "../components/structure/featured-project";
 const IndexPage = () => (
   <Layout>
     <CtaInvolved />
+    <CitizenScienceInvite />
       <WhyUs />
       <FeaturedProject />
       <Collaborators />
