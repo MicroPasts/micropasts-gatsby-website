@@ -39,6 +39,24 @@ const npmTools = [
     image: "/tools/3d-model-paradata-builder.png",
     url: "https://micropasts.github.io/3d-model-paradata-builder/",
   },
+  {
+    title: "@micropasts/dicom-viewer",
+    description: "A lightweight component for displaying DICOM medical images.",
+    image: "/tools/dicom-viewer.png",
+    url: "https://micropasts.github.io/dicom-viewer/",
+  },
+  {
+    title: "@micropasts/rti-viewer",
+    description: "A lightweight component for displaying RTI (Reflectance Transformation Imaging) files.",
+    image: "/tools/rti-viewer.png",
+    url: "https://micropasts.github.io/rti-viewer/",
+  },
+  {
+    title: "@micropasts/linked-art-toolkit",
+    description: "A toolkit for working with Linked Art data.",
+    image: "/tools/linked-art-toolkit.png",
+    url: "https://micropasts.github.io/linked-art-toolkit/",
+  }
 ];
 
 const ToolCard = ({ tool }) => (
@@ -78,10 +96,10 @@ const NpmTools = () => (
   <section className="npm-tools-slider py-5 bg-light" aria-labelledby="npm-tools-heading">
     <Container>
       <span className="text-success mb-3 d-block text-uppercase fw-bold ls-xl text-center">
-        Micro Open-source tools
+        Micro Open-source tools 
       </span>
       <h2 id="npm-tools-heading" className="display-5 mt-3 mb-5 text-dark fw-bold text-center">
-        Tools to support open-source research
+        Tools to support heritage science research
       </h2>
 
       <Carousel
@@ -91,7 +109,7 @@ const NpmTools = () => (
         controls
         className="npm-tools-carousel pb-5"
       >
-        {[0, 2, 4].map((startIndex) => (
+        {Array.from({ length: Math.ceil(npmTools.length / 2) }, (_, index) => index * 2).map((startIndex) => (
           <Carousel.Item key={startIndex}>
             <Row className="justify-content-center g-4 px-lg-5 px-3">
               {npmTools.slice(startIndex, startIndex + 2).map((tool) => (

@@ -1,7 +1,7 @@
 ---
 title: Professor
 name: Daniel Pett
-institution: "St. Edmund's College"
+institution: "Unattached - employ him!"
 homepage: https://museologi.st
 image: ../../images/team/daniel-pett.png
 twitter: dejpett
