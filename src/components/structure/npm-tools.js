@@ -56,6 +56,12 @@ const npmTools = [
     description: "A toolkit for working with Linked Art data.",
     image: "/tools/linked-art-toolkit.png",
     url: "https://micropasts.github.io/linked-art-toolkit/",
+  },
+  {
+    title: "@micropasts/story-viewer",
+    description: "A browser tool for creating structured stories using IIIF, 3D, Linked Art, narrative and more.",
+    image: "/tools/story-viewer.png",
+    url: "https://micropasts.github.io/story-viewer/",
   }
 ];
 
