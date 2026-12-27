@@ -62,7 +62,20 @@ const npmTools = [
     description: "A browser tool for creating structured stories using IIIF, 3D, Linked Art, narrative and more.",
     image: "/tools/story-viewer.png",
     url: "https://micropasts.github.io/story-viewer/",
+  },
+  {
+    title: "@micropasts/glb-compressor",
+    description: "A tool for compressing GLB 3D model files.",
+    image: "/tools/glb-compressor.png",
+    url: "https://micropasts.github.io/glb-compressor/",
+  },
+  {
+    title: "@micropasts/cultural-sensitivity-auditor",
+    description: "A tool for auditing cultural sensitivity in heritage science projects.",
+    image: "/tools/cultural-sensitivity.png",
+    url: "https://micropasts.github.io/cultural-sensitivity-audit/",
   }
+
 ];
 
 const ToolCard = ({ tool }) => (
