@@ -73,7 +73,7 @@ const npmTools = [
     title: "@micropasts/cultural-sensitivity-auditor",
     description: "A tool for auditing cultural sensitivity in heritage science projects.",
     image: "/tools/cultural-sensitivity.png",
-    url: "https://micropasts.github.io/cultural-sensitivity-audit/",
+    url: "https://micropasts.github.io/cultural-sensitivity-auditor/#/overview/",
   },
   {
     title: "@micropasts/didactic",
