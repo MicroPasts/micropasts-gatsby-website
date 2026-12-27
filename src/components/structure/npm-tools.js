@@ -80,6 +80,12 @@ const npmTools = [
     description: "A lightweight component for creating museum label text with AI",
     image: "/tools/didactic.png",
     url: "https://micropasts.github.io/didactic/",
+  },
+  {
+    title: "@micropasts/splat-viewer",
+    description: "A lightweight component for displaying Gaussian Splat data.",
+    image: "/tools/splat-viewer.png",
+    url: "https://micropasts.github.io/splat-viewer/",
   }
 
 ];
