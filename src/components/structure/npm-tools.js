@@ -74,6 +74,12 @@ const npmTools = [
     description: "A tool for auditing cultural sensitivity in heritage science projects.",
     image: "/tools/cultural-sensitivity.png",
     url: "https://micropasts.github.io/cultural-sensitivity-audit/",
+  },
+  {
+    title: "@micropasts/didactic",
+    description: "A lightweight component for creating museum label text with AI",
+    image: "/tools/didactic.png",
+    url: "https://micropasts.github.io/didactic/",
   }
 
 ];
