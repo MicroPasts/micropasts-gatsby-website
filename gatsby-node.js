@@ -30,6 +30,18 @@ exports.createPages = async ({ graphql, actions }) => {
                   }
               }
           }
+          allLegal: allMarkdownRemark(
+              filter: { frontmatter: { section: { eq: "legal" } } }
+          ) {
+              edges {
+                  node {
+                      id
+                      frontmatter {
+                          slug
+                      }
+                  }
+              }
+          }
       }
   `);
 
@@ -61,6 +73,19 @@ exports.createPages = async ({ graphql, actions }) => {
     createPage({
       path: `${node.frontmatter.slug}/`,
       component: partnerTemplate,
+      context: {
+        id: node.id,
+      },
+    });
+  });
+
+  // Template for legal pages (Privacy Policy, Terms of Service)
+  const legalTemplate = path.resolve("src/templates/legal-page.js");
+
+  result.data.allLegal.edges.forEach(({ node }) => {
+    createPage({
+      path: `${node.frontmatter.slug}/`,
+      component: legalTemplate,
       context: {
         id: node.id,
       },

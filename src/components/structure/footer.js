@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "gatsby";
 import { Col, Container, Row } from "react-bootstrap";
 import {FontAwesomeIcon} from '@fortawesome/react-fontawesome';
 import {
@@ -78,6 +79,30 @@ const Footer = () => {
                     />
                     <p>Institute of Archaeology,<br/>31-34 Gordon Square,<br/>London<br/>WC1H 0PY</p>
                     <p><a className={'text-white'} href={"mailto:info@micropasts.org"}>info@micropasts.org</a></p>
+                  </Col>
+                </Row>
+              </Container>
+            </section>
+
+            <section className="border-top border-secondary pt-3 pb-4 mt-4">
+              <Container>
+                <Row className="align-items-center">
+                  <Col md={6} className="text-center text-md-start mb-2 mb-md-0">
+                    <small>&copy; {new Date().getFullYear()} MicroPasts</small>
+                  </Col>
+                  <Col md={6} className="text-center text-md-end">
+                    <ul className="list-inline mb-0">
+                      <li className="list-inline-item me-3">
+                        <Link to="/privacy-policy/" className="text-white">
+                          Privacy Policy
+                        </Link>
+                      </li>
+                      <li className="list-inline-item">
+                        <Link to="/terms-of-service/" className="text-white">
+                          Terms of Service
+                        </Link>
+                      </li>
+                    </ul>
                   </Col>
                 </Row>
               </Container>
